@@ -1,0 +1,7 @@
+{
+  "name": "Murikimpano Market",
+  "description": "A high-performance, multilingual global e-commerce platform supporting Kirundi, Kinyarwanda, English, Swahili, French, Chinese, and Hindi.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
